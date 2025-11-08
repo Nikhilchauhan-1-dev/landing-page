@@ -1,0 +1,164 @@
+*{
+    margin: 0px;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: #1f2937
+}
+
+.header{
+    margin: 10px 70px 10px 70px;
+    display: flex;
+    justify-content: center;
+    gap: 700px;
+    color: white;
+}
+.header ul{
+    flex-shrink: 1;      /*this*/
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+    margin:20px 40px 20px 40px; 
+}
+.logo{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin:10px 150px 10px 150px;
+}
+
+
+.section1{
+    margin: 10vw;
+    color: white;
+    display: flex;
+    gap: 10vw;
+    justify-content: center;
+}
+.section1 div{
+    flex-shrink: 1;    /*this*/
+}
+.text h1{
+    font-size: 45px;
+}
+.text p{
+    font-size: 18px;
+    margin: 20px;
+    font-weight: lighter;
+    opacity: 0.7;
+}
+.text button{
+    background-color: rgb(53, 94, 255);
+    color: white;
+    height: 40px;
+    width: 90px;
+    border-radius: 10px;
+}
+.section1image img{
+    border: 5px solid #1f2937;
+    border-radius: 20px;
+    justify-content: center;
+}
+.section1image div{
+    text-align: center;
+}
+
+.section2{
+    background-color: white;
+    color:black;
+    padding: 50px;
+}
+.section2heading{
+    margin: 50px;
+    text-align: center;
+    font-weight: 400;
+    font-size: 25px;
+}
+.section2 ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;   /*why is this not working*/
+}
+.section2 ul img{
+    border: 3px solid black;
+    border-radius: 10px;
+    flex-shrink: 1;      /*this*/
+}
+.section2 ul div{
+    text-align: center;
+}
+
+#about{
+    box-sizing: border-box;
+    background-color: rgb(222, 222, 222);
+    text-align: center;
+    padding: 100px;
+}
+#about .heading{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+#about .subtext{
+    font-size: 20px;
+}
+
+.box{
+    background-color: white;
+    padding: 70px 0px 70px 0px;
+    align-content: center;
+    display: flex;
+    justify-content: center;
+}
+#sign-in{
+    background-color: rgb(53, 94, 255);
+    flex-shrink: 1;       /*this*/
+    color: black;
+    text-align: center;
+    border-radius: 30px;
+    align-content: center;
+    padding: 50px;
+    box-sizing: border-box;
+}
+#sign-in ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    flex-shrink: 1;
+    gap: 300px;
+}
+#sign-in ul li{
+    flex-shrink: 1;      /*this*/
+}
+#sign-in ul div{
+    font-size: 20px;
+    color: white;
+}
+#sign-in ul .callforaction{
+    font-weight: 500;
+    padding: 5px;
+}
+#sign-in ul .subtext{
+    font-size: 15px;
+    opacity: 0.9;
+}
+#sign-in ul button{
+    background-color: rgb(53, 94, 255);
+    color: white;
+    height: 40px;
+    width: 90px;
+    border-radius: 10px;
+    border-color: azure;
+}
+
+.copyright{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding:15px;
+    color: white;
+    text-align: center;
+}
